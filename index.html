@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>지쿱카페 게르마늄 블랙 - 프리미엄 바이오 커피</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+        
+        body { 
+            font-family: 'Noto Sans KR', sans-serif; 
+            background-color: #ffffff; 
+            color: #1a1a1a; 
+            scroll-behavior: smooth;
+            line-height: 1.6;
+            word-break: keep-all;
+        }
+
+        /* 가독성 최적화 타이포그래피 */
+        .text-title { font-size: clamp(1.8rem, 8vw, 4rem); line-height: 1.2; font-weight: 900; letter-spacing: -0.05em; }
+        .text-subtitle { font-size: clamp(1rem, 4vw, 1.5rem); font-weight: 500; color: #4b5563; }
+        
+        .highlight { color: #8b5cf6; } 
+        .bg-premium { background-color: #0f172a; } 
+        .text-gold { color: #fbbf24; } 
+
+        .section-container { max-width: 1100px; margin: 0 auto; }
+        
+        /* 이미지 반응형 최적화 */
+        .responsive-img { 
+            width: 100%; 
+            height: auto; 
+            display: block; 
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        
+        /* 섹션 간격 조절 (모바일 고려) */
+        .py-section { padding-top: 5rem; padding-bottom: 5rem; }
+        @media (min-width: 768px) {
+            .py-section { padding-top: 8rem; padding-bottom: 8rem; }
+        }
+
+        /* 탭 버튼 스타일 */
+        .tab-btn {
+            flex: 1;
+            padding: 18px 5px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            background-color: #f1f5f9;
+            color: #64748b;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s;
+        }
+        @media (min-width: 768px) {
+            .tab-btn { font-size: 1.1rem; padding: 25px 10px; }
+        }
+        .tab-btn.active {
+            color: #ffffff;
+            background-color: #8b5cf6;
+            border-color: #8b5cf6;
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.5s ease-out; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 모바일 중앙 정렬 최적화 CTA 버튼 */
+        .btn-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+            color: white;
+            font-weight: 800;
+            padding: 18px 30px;
+            border-radius: 9999px;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.4);
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto; /* 자체 중앙 정렬 보조 */
+        }
+        @media (min-width: 768px) {
+            .btn-cta { font-size: 1.3rem; padding: 22px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. 히어로 섹션 -->
+    <section class="relative bg-gray-50 overflow-hidden px-4 py-12 md:py-24">
+        <div class="section-container flex flex-col md:flex-row items-center gap-10">
+            <div class="flex-1 text-center md:text-left order-2 md:order-1">
+                <p class="text-purple-600 font-black text-sm md:text-base tracking-widest mb-4 uppercase">Bio Coffee Revolution</p>
+                <h1 class="text-title mb-6">
+                    마시는 순간,<br>
+                    <span class="highlight">세포가 숨을 쉰다</span>
+                </h1>
+                <p class="text-subtitle mb-8">
+                    커피를 넘어선 생기 에너지,<br class="hidden md:block">
+                    지쿱카페 게르마늄 블랙이 답입니다.
+                </p>
+                <!-- 버튼 중앙 정렬을 위해 items-center 추가 -->
+                <div class="flex flex-col items-center md:items-start gap-4">
+                    <a href="#purchase" class="btn-cta">
+                        첫 잔의 기적 경험하기 <i class="fa-solid fa-arrow-right ml-3"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1 order-1 md:order-2 w-full">
+                <img src="images/지쿱카페 모델이미지.jpg" alt="지쿱카페 모델이미지" class="responsive-img shadow-2xl rounded-[2rem] md:rounded-[3rem] mx-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 성분 데이터 섹션 -->
+    <section class="py-section px-4 bg-white">
+        <div class="section-container">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-4xl font-black mb-4">압도적인 성분 수치</h2>
+                <p class="text-gray-500">과학적으로 검증된 한 잔의 힘</p>
+            </div>
+            <div class="bg-slate-50 p-4 md:p-12 rounded-[2rem] border border-slate-100">
+                <img src="images/제품특징1.jpg" alt="핵심 성분 데이터" class="responsive-img mb-10">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <p class="text-purple-600 font-black text-2xl">게르마늄 50ug</p>
+                        <p class="text-xs text-gray-400 mt-1 italic">산소공급 · 디톡스 · 면역</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <p class="text-purple-600 font-black text-2xl">베타글루칸 730mg</p>
+                        <p class="text-xs text-gray-400 mt-1 italic">영지버섯 정수 · 항염</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <p class="text-purple-600 font-black text-2xl">폴리페놀 230mg</p>
+                        <p class="text-xs text-gray-400 mt-1 italic">강력 항산화 · 노화방지</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 게르마늄 원리 섹션 -->
+    <section class="py-section px-4 bg-premium text-white">
+        <div class="section-container text-center">
+            <h2 class="text-2xl md:text-4xl font-black mb-12">게르마늄, 왜 필요한가요?</h2>
+            <div class="max-w-3xl mx-auto mb-16">
+                <img src="images/게르마늄이란.jpg" alt="게르마늄 정의" class="responsive-img shadow-none">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white/5 p-6 md:p-10 rounded-3xl border border-white/10">
+                    <img src="images/제품특징3.jpg" alt="적혈구 활성화" class="responsive-img mb-8">
+                    <h4 class="text-xl font-bold text-gold">늙은 세포를 깨우는 산소</h4>
+                    <p class="text-gray-400 text-sm mt-4 italic">적혈구에 산소를 공급하여 신체 에너지 수준을 높입니다.</p>
+                </div>
+                <div class="bg-white/5 p-6 md:p-10 rounded-3xl border border-white/10">
+                    <img src="images/제품특징2.jpg" alt="디톡스 원리" class="responsive-img mb-8">
+                    <h4 class="text-xl font-bold text-gold">체내 노폐물 배출(디톡스)</h4>
+                    <p class="text-gray-400 text-sm mt-4 italic">중금속 배출 및 면역 세포 활성화에 도움을 줍니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 영지버섯 섹션 -->
+    <section class="py-section px-4 bg-white">
+        <div class="section-container">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="text-2xl md:text-4xl font-black mb-6">불로초 영지버섯의<br class="hidden md:block">풍부한 영양</h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        산삼만큼 귀한 영지버섯의 유효성분을 그대로 담았습니다. 체중 감소 및 면역력 강화에 도움을 주는 베타글루칸의 정수를 경험하세요.
+                    </p>
+                    <img src="images/영지버섯.jpg" alt="영지버섯 효능" class="responsive-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 맛과 제조 공법 -->
+    <section class="py-section px-4 bg-gray-50">
+        <div class="section-container text-center">
+            <h2 class="text-2xl md:text-4xl font-black mb-12 italic">The Secret of Taste</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm">
+                    <img src="images/네슬레커피사용.jpg" alt="네슬레 원료" class="responsive-img mb-6">
+                    <p class="font-bold text-lg">네슬레 150년의 블렌딩 기술</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm">
+                    <img src="images/저온로스팅공법.jpg" alt="저온 로스팅" class="responsive-img mb-6">
+                    <p class="font-bold text-lg">풍미를 보존하는 저온 공법</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 제조사 신뢰도 섹션 -->
+    <section class="py-section px-4 bg-white">
+        <div class="section-container">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-4xl font-black mb-4">믿을 수 있는 제조사,<br><span class="highlight">제너럴바이오(주)</span></h2>
+                <p class="text-gray-600 leading-relaxed max-w-2xl mx-auto">
+                    자연에서 얻은 원료를 독자적인 바이오 기술로 완성합니다.<br>
+                    CGMP 인증 시설에서 엄격하게 생산되는 프리미엄 품질을 약속합니다.
+                </p>
+            </div>
+            <div class="rounded-[2rem] overflow-hidden shadow-lg">
+                <img src="images/제너럴바이오 전경 사진.jpg" alt="제너럴바이오 전경 사진" class="w-full h-auto block">
+                <div class="bg-gray-900 p-4 text-center">
+                    <p class="text-gray-400 text-sm font-medium">제너럴바이오(주) 남원 캠퍼스 전경</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 품질 인증서 -->
+    <section class="py-section px-4 bg-gray-50">
+        <div class="section-container text-center">
+            <h2 class="text-2xl md:text-3xl font-black mb-12">글로벌이 인정한 품질</h2>
+            <div class="max-w-4xl mx-auto p-4 bg-white shadow-sm border border-gray-100 rounded-3xl">
+                <img src="images/성분 확인 검증.jpg" alt="인증서 모음" class="responsive-img shadow-none">
+            </div>
+            <p class="mt-8 text-gray-500 text-sm italic">SGS, 미국 BETA 연구소 등 세계적 기관의 검증 완료</p>
+        </div>
+    </section>
+
+    <!-- 8. 가이드 & 하단 정보 탭 -->
+    <section class="py-section px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <!-- 음용 가이드 -->
+            <div class="bg-white rounded-[2rem] shadow-sm overflow-hidden mb-12 border border-slate-200">
+                <div class="p-6 bg-purple-600 text-white text-center font-bold text-lg">커피를 즐기는 최상의 방법</div>
+                <div class="p-4 md:p-8">
+                    <img src="images/커피를 즐기는 최상의 방법.jpg" alt="음용 가이드" class="responsive-img border-none shadow-none">
+                </div>
+            </div>
+
+            <!-- 하단 정보 탭 버튼 그룹 -->
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="flex flex-row">
+                    <button onclick="openTab('faq')" class="tab-btn active" id="btn-faq">FAQ</button>
+                    <button onclick="openTab('product-details')" class="tab-btn" id="btn-details">제품상세보기</button>
+                    <button onclick="openTab('shipping-info')" class="tab-btn" id="btn-shipping">배송/교환/반품</button>
+                </div>
+                
+                <div class="p-2 md:p-6 bg-white">
+                    <div id="faq" class="tab-content active">
+                        <img src="images/FAQ.jpg" alt="FAQ 안내" class="w-full h-auto rounded-xl">
+                    </div>
+                    <div id="product-details" class="tab-content">
+                        <img src="images/제품상세보기.jpg" alt="제품 상세 정보" class="w-full h-auto rounded-xl">
+                    </div>
+                    <div id="shipping-info" class="tab-content">
+                        <img src="images/배송교환반품.jpg" alt="배송 교환 반품 안내" class="w-full h-auto rounded-xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. 최종 구매 유도 (CTA) -->
+    <section id="purchase" class="py-section px-4 bg-black text-white text-center">
+        <div class="section-container">
+            <h2 class="text-3xl md:text-5xl font-black mb-8 leading-tight">
+                오늘 당신의 세포에<br>
+                <span class="highlight">산소를 선물하세요</span>
+            </h2>
+            <!-- 모바일 중앙 위아래 배치를 위해 items-center 추가 -->
+            <div class="flex flex-col items-center md:flex-row md:justify-center gap-6 mt-12">
+                <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=390&signature=82cef81ac87853b9eb7c7a7e3e9739f45299ec0cda1090f1fc148bf7cb0c5706" 
+                   target="_blank" class="btn-cta bg-white !text-black hover:!bg-purple-100">
+                    게르마늄 블랙 30포 구매
+                </a>
+                <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=391&signature=f680cf06cc6073164c2a91e33ac00cf5a68c334ca8062e9da596f6de53221bbd" 
+                   target="_blank" class="btn-cta">
+                    기적의 한 잔(3BOX 무료배송) 구매
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 py-12 text-center text-gray-400 text-xs px-6">
+        <p class="max-w-2xl mx-auto leading-relaxed">
+            * 본 상세페이지는 지쿱(주)의 공식 자료를 기반으로 제작되었습니다. 본 제품은 건강보조를 위한 커피로, 질병의 예방 및 치료를 위한 의약품이 아닙니다.
+        </p>
+        <p class="mt-4 opacity-50">&copy; GCOOP CAFE. PREMIUM BIO COFFEE.</p>
+    </footer>
+
+    <script>
+        function openTab(tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(c => c.classList.remove('active'));
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            if (event && event.currentTarget) {
+                event.currentTarget.classList.add('active');
+            }
+        }
+    </script>
+
+</body>
+</html>
